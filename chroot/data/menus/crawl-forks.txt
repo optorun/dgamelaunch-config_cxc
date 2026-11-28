@@ -1,0 +1,20 @@
+Crawl server (France) hosted and maintained by melvinkitnick.
+------------------------------------------------------------------------------
+Webtiles:           https://crawl.xtahua.com/
+Crawl information:  http://crawl.develz.org/
+------------------------------------------------------------------------------
+** Games on this server are recorded for in-progress viewing and playback! **
+------------------------------------------------------------------------------
+
+Logged in as: $USERNAME
+
+Select a Crawl fork:
+
+K) BcadrenCrawl
+B) BCrawl
+U) Stoat Soup
+H) Chili
+
+q) Return to main menu
+
+=>

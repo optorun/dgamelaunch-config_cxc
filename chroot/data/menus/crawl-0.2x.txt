@@ -1,0 +1,21 @@
+Crawl server (France) hosted and maintained by melvinkitnick.
+------------------------------------------------------------------------------
+Webtiles:           https://crawl.xtahua.com/
+Crawl information:  http://crawl.develz.org/
+------------------------------------------------------------------------------
+** Games on this server are recorded for in-progress viewing and playback! **
+------------------------------------------------------------------------------
+
+Logged in as: $USERNAME
+
+Select a released DCSS version (0.2x):
+
+9) DCSS 0.29
+8) DCSS 0.28
+7) DCSS 0.27
+6) DCSS 0.26
+5) DCSS 0.25
+
+q) Return to main menu
+
+=>

@@ -11,22 +11,9 @@ Logged in as: $USERNAME (admin)
 W) Watch games in progress
 
 T) DCSS Trunk
-5) DCSS 0.35
-4) DCSS 0.34
-3) DCSS 0.33
-2) DCSS 0.32
-1) DCSS 0.31
-0) DCSS 0.30
-9) DCSS 0.29
-8) DCSS 0.28
-7) DCSS 0.27
-6) DCSS 0.26
-5) DCSS 0.25
-K) BcadrenCrawl
-B) BCrawl
-U) Stoat Soup
-H) Chili
-
+3) DCSS 0.3x
+2) DCSS 0.2x
+F) Crawl forks
 
 c) Change password  e) Change email address
 
